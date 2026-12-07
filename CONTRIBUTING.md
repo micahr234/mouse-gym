@@ -15,7 +15,7 @@ Mouse Gym is actively developed and contributions are very welcome — whether t
 # Clone and create a standard Python 3.15 virtual environment (via uv)
 git clone https://github.com/micahr234/mouse-gym.git
 cd mouse-gym
-source scripts/install.sh
+source install.sh
 ```
 
 This installs the package in editable mode with the `dev` and `all` extras (`all` bundles `examples`, including Jupyter). Activate with `source .venv/bin/activate`. The install uses standard CPython (`3.15`). `GroupEnv(num_workers>0)` runs persistent spawned processes with shared-memory payloads.

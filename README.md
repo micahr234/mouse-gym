@@ -33,7 +33,7 @@ For development (standard Python **3.15** via uv):
 ```bash
 git clone https://github.com/micahr234/mouse-gym.git
 cd mouse-gym
-source scripts/install.sh
+source install.sh
 ```
 
 
