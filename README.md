@@ -25,7 +25,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the full release history.
 **Requirements:** standard Python 3.15+, Gymnasium ≥ 1.4, NumPy ≥ 2.5.4 (NumPy is also pulled in by Gymnasium).
 
 ```bash
-pip install mouse-gym
+pip install "mouse-gym @ git+https://github.com/micahr234/mouse-gym.git@v2.0.0"
 ```
 
 For development (standard Python **3.15** via uv):

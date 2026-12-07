@@ -49,17 +49,18 @@ If you add a new feature, add or extend a test under [`tests/`](tests/) and/or a
 - Avoid silent fallbacks — if a precondition isn't met, raise a clear error.
 - Comments should explain *why*, not *what*.
 
-## Releasing to PyPI
+## GitHub releases
 
-Publishing is automated by [`.github/workflows/publish.yml`](.github/workflows/publish.yml) using [PyPI trusted publishing](https://docs.pypi.org/trusted-publishers/) (OIDC).
+Releases are identified by annotated GitHub tags. This repository does not
+publish packages to PyPI.
 
-### Publishing a version
+1. Update `version` in `pyproject.toml` and the release notes in `CHANGELOG.md`.
+2. Run the project checks, build the distributions, and validate their metadata.
+3. Commit and push the reviewed changes to `main`.
+4. Create and push an annotated tag matching the package version (`vX.Y.Z`).
 
-1. Bump `version` in `pyproject.toml` on `main`.
-2. Commit, push, and create an annotated tag matching the version (e.g. `v0.1.1` for version `0.1.1`).
-3. Push the tag: `git push origin v0.1.1` — the Publish workflow runs on tag push.
-
-You can also run the workflow manually from the Actions tab (**Publish** → **Run workflow**).
+Install a release from its GitHub tag, or clone the repository and use its
+installation script for development.
 
 ## Questions
 
